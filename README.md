@@ -64,26 +64,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-| 提交语言排行 | 代码语言分布 |
-| :---: | :---: |
-| <img width="420" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Han-YLun&theme=github_dark" alt="most commit language" /> | <img width="420" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Han-YLun&theme=github_dark" alt="repos per language" /> |
-
-<img src="https://streak-stats.demolab.com?user=Han-YLun&theme=tokyonight&hide_border=true&locale=zh_Hans" alt="GitHub streak" />
-
-**📈 近一年贡献**
-
-<img width="100%" src="https://ghchart.rshah.org/2f81f7/Han-YLun" alt="contribution chart" />
-
-</div>
-
-> 大部分日常产出在企业私有仓库，这里的公开仓库以早期全栈作品和算法练习为主。
-
----
-
 ## 📌 Featured Projects
 
 | 项目 | 简介 | 数据 |
