@@ -15,6 +15,7 @@
 ## 🧑‍💻 About me
 
 - 🤖 现在主要做 **AI 应用的后端**：LLM 接入与编排、RAG 检索、Agent / MCP 工具调用，以及支撑它们的数据平台（采集 → 清洗 → 入库 → 检索）。
+- 🎯 落地场景：非结构化文档的理解与字段抽取、内容合规审核、系统异常自动研判 —— 把模型能力接进真实业务流程，而不是停在 demo。
 - 🧱 后端以 **Python / FastAPI** 为主，PostgreSQL、Redis、消息队列、任务队列与 K8s 部署都自己上手；接口设计、鉴权、可观测性（Sentry / OpenTelemetry）一路做到底。
 - 🎨 也能把前端独立做完：**Next.js / React / TypeScript**（也写过 Vue），从页面到 BFF 不用等排期。
 - 🌱 早期是 **Java / Spring Cloud** 微服务出身，现在更关注「数据 + 模型 + 服务」怎么串成一条可靠的链路。
