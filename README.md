@@ -68,8 +68,6 @@
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Han-YLun&theme=github_dark" alt="profile details" />
-
 | 提交语言排行 | 代码语言分布 |
 | :---: | :---: |
 | <img width="420" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Han-YLun&theme=github_dark" alt="most commit language" /> | <img width="420" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Han-YLun&theme=github_dark" alt="repos per language" /> |
